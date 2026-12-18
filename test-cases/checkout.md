@@ -19,3 +19,6 @@
 ## TC-013: Apply coupon SAVE10
 - Input: enter code SAVE10 tại step Review
 - Expected: discount 10% applied, total recalculated
+
+## Refund policy
+- Refund within 24h of booking, no fee.
