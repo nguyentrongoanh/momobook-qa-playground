@@ -1,0 +1,10 @@
+# Test cases — Checkout
+
+## TC-010: Chọn gói Birthday Basic
+- Input: pick package Birthday Basic ()
+- Expected: cart total = $50 USD
+
+## TC-011: Thanh toán qua Visa
+- Input: card=4242 4242 4242 4242
+- Expected: payment status = success
+
