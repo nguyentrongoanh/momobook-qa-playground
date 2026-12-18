@@ -11,3 +11,7 @@
 
 ## Note
 - All packages support 10% coupon code SAVE10.
+
+## TC-012: Thanh toán qua MasterCard
+- Input: card=5555... valid
+- Expected: payment status = success
