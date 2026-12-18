@@ -15,3 +15,7 @@
 ## TC-012: Thanh toán qua MasterCard
 - Input: card=5555... valid
 - Expected: payment status = success
+
+## TC-013: Apply coupon SAVE10
+- Input: enter code SAVE10 tại step Review
+- Expected: discount 10% applied, total recalculated
