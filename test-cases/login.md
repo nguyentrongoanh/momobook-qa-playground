@@ -1,7 +1,7 @@
 # Test cases — Login
 
 ## TC-001: Login với email hợp lệ
-- Input: email=user@momo.com, password=Abc@123
+- Input: email=user@momo.com, password=Momo@2026
 - Expected: redirect sang /home
 
 ## TC-002: Login sai password 3 lần → khóa account
