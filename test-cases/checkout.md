@@ -22,3 +22,7 @@
 
 ## Refund policy
 - Refund within 24h of booking, no fee.
+
+## TC-014: Hủy booking trong 24h
+- Input: cancel booking lúc +12h sau khi đặt
+- Expected: refund 100%
