@@ -8,3 +8,6 @@
 - Input: card=4242 4242 4242 4242
 - Expected: payment status = success
 
+
+## Note
+- All packages support 10% coupon code SAVE10.
