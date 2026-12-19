@@ -5,3 +5,6 @@
 
 ## Fields required
 - Invoice number, date, buyer info, items, VAT, total
+
+## Edge cases
+- Refund case: invoice marked VOID
