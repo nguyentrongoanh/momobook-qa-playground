@@ -12,3 +12,13 @@
 ## TC-003: Login với email rỗng
 - Input: email="", password=Abc@123
 - Expected: báo lỗi "Email is required"
+
+## TC-021: Invite guest scenario 1
+
+## TC-022: Invite guest scenario 2
+
+## TC-023: Invite guest scenario 3
+
+## TC-024: Invite guest scenario 4
+
+## TC-025: Invite guest scenario 5
