@@ -2,3 +2,6 @@
 
 ## Overview
 - Generate PDF invoice sau khi thanh toán xong
+
+## Fields required
+- Invoice number, date, buyer info, items, VAT, total
