@@ -26,3 +26,6 @@
 ## TC-014: Hủy booking trong 24h
 - Input: cancel booking lúc +12h sau khi đặt
 - Expected: refund 100%
+
+## UI copy fix
+- Button text: "Thanh Toán" (not "Thanh Toáne")
