@@ -22,3 +22,6 @@
 ## TC-024: Invite guest scenario 4
 
 ## TC-025: Invite guest scenario 5
+
+## TC-040: Social login Google (WIP — chưa test)
+- TODO: thêm mock Google OAuth
