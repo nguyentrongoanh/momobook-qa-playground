@@ -4,3 +4,6 @@
 - Initial public release of MomoBook
 - Features: login, checkout, payment, invite
 - Bug fixes: BUG-001 (Birthday Basic pricing)
+
+## v1.1 (planned)
+- Invoice generation feature
